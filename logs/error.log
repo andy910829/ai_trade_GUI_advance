@@ -1,0 +1,34 @@
+2025-04-08 00:59:04,552 - ERROR - 獲取帳戶餘額 操作失敗: APIError(code=-2015): Invalid API-key, IP, or permissions for action, request ip: 150.116.138.49
+Traceback (most recent call last):
+  File "/Users/laiguanhua/Desktop/ai_trading/binance_api.py", line 389, in get_account_balance
+    balance = self.client.futures_account_balance()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/laiguanhua/Desktop/ai_trading/.env/lib/python3.12/site-packages/binance/client.py", line 7785, in futures_account_balance
+    return self._request_futures_api("get", "balance", True, 3, data=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/laiguanhua/Desktop/ai_trading/.env/lib/python3.12/site-packages/binance/client.py", line 126, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/laiguanhua/Desktop/ai_trading/.env/lib/python3.12/site-packages/binance/client.py", line 89, in _request
+    return self._handle_response(self.response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/laiguanhua/Desktop/ai_trading/.env/lib/python3.12/site-packages/binance/client.py", line 98, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2015): Invalid API-key, IP, or permissions for action, request ip: 150.116.138.49
+2025-04-08 00:59:09,303 - ERROR - 獲取帳戶餘額 操作失敗: APIError(code=-2015): Invalid API-key, IP, or permissions for action, request ip: 150.116.138.49
+Traceback (most recent call last):
+  File "/Users/laiguanhua/Desktop/ai_trading/binance_api.py", line 389, in get_account_balance
+    balance = self.client.futures_account_balance()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/laiguanhua/Desktop/ai_trading/.env/lib/python3.12/site-packages/binance/client.py", line 7785, in futures_account_balance
+    return self._request_futures_api("get", "balance", True, 3, data=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/laiguanhua/Desktop/ai_trading/.env/lib/python3.12/site-packages/binance/client.py", line 126, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/laiguanhua/Desktop/ai_trading/.env/lib/python3.12/site-packages/binance/client.py", line 89, in _request
+    return self._handle_response(self.response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/laiguanhua/Desktop/ai_trading/.env/lib/python3.12/site-packages/binance/client.py", line 98, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2015): Invalid API-key, IP, or permissions for action, request ip: 150.116.138.49
