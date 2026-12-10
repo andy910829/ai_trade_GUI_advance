@@ -1,7 +1,10 @@
-python-binance==1.0.19
-apscheduler==3.10.4
-PyQt6==6.6.1
-python-dotenv==1.0.0
-google-generativeai==0.3.2
-pandas==2.2.0
-numpy==1.26.3 
+# 執行期依賴（2026-12-10 查證的最新穩定版；pyproject.toml 為準）
+python-binance==1.0.38
+google-genai==1.9.0
+pydantic==2.14.4
+pydantic-settings==2.16.4
+pandas==3.1.2
+numpy==2.5.5
+loguru==0.8.0
+python-dotenv==1.2.4
+httpx==0.29.0

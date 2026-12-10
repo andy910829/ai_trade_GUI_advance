@@ -1,0 +1,18 @@
+# 金鑰與本機資料（絕對不要 commit）
+.env
+api_config.txt
+*.env
+
+# 執行期產生的檔案
+data/
+logs/
+prompts/
+*.log
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+
+# 舊版遺留的明文設定（如果本機還有，刪掉改用 .env）
+api_config.txt
