@@ -1,3 +1,0 @@
-平倉訂單失敗: APIError(code=-2022): ReduceOnly Order is rejected.
-side: BUY
-quantity: -0.008
